@@ -1,0 +1,30 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f2f2f2;
+}
+
+input,button{
+    padding:8px;
+    margin:10px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+}
+
+#jobs{
+    display:grid;
+    grid-template-columns:repeat(4,1fr); /* 4 per row */
+    gap:15px;
+    padding:20px;
+}
+
+.job{
+    background:white;
+    padding:10px;
+    border-radius:6px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
